@@ -672,6 +672,10 @@
       "url": "https://releases.nixos.org/nix/nix-2.36.0/nix-2.36.0-aarch64-darwin.tar.xz",
       "hash": "sha256-Dhyt2R3hWA8cXDTZAEtlxkZfDroFWjPCA8MFv2jB52U="
     },
+    "2.36.1": {
+      "url": "https://releases.nixos.org/nix/nix-2.36.1/nix-2.36.1-aarch64-darwin.tar.xz",
+      "hash": "sha256-tfIvz8fIUnWOejI47SjmTde0kv4OFYUCsYeVD0qqiwI="
+    },
     "2.4": {
       "url": "https://releases.nixos.org/nix/nix-2.4/nix-2.4-aarch64-darwin.tar.xz",
       "hash": "sha256-R/SgKZp4zjluQ3wuyijWIZmDcw7diA8jhzmTWnceKeQ="
